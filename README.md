@@ -1,5 +1,7 @@
 # Diagram Template Catalog (54 Visual Types)
 
+**Live Interactive HTML Gallery (GitHub Pages):** https://kenhuangus.github.io/diagram-template/
+
 A reference library of 54 editorial diagram types generated with [diagram-design](https://github.com/cathrynlavery/diagram-design) (MIT License).
 Each diagram type is provided in three formats:
 
