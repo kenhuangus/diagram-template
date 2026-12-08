@@ -42,11 +42,11 @@
         <text x="331" y="189" fill="#2d3142" font-size="11" font-weight="600" font-family="'Geist', sans-serif" text-anchor="end">Iceberg integration</text>
 
         <!-- Scale ticks on first (top) axis only -->
-        <text x="494" y="82" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">10</text>
-        <text x="494" y="114" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">8</text>
-        <text x="494" y="146" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">6</text>
-        <text x="494" y="178" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">4</text>
-        <text x="494" y="210" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" text-anchor="end">2</text>
+        <text x="494" y="82" fill="#4f5d75" font-size="10.5" font-family="'Geist Mono', monospace" text-anchor="end">10</text>
+        <text x="494" y="114" fill="#4f5d75" font-size="10.5" font-family="'Geist Mono', monospace" text-anchor="end">8</text>
+        <text x="494" y="146" fill="#4f5d75" font-size="10.5" font-family="'Geist Mono', monospace" text-anchor="end">6</text>
+        <text x="494" y="178" fill="#4f5d75" font-size="10.5" font-family="'Geist Mono', monospace" text-anchor="end">4</text>
+        <text x="494" y="210" fill="#4f5d75" font-size="10.5" font-family="'Geist Mono', monospace" text-anchor="end">2</text>
 
         <!-- Non-focal series (smallest to largest, back to front) -->
         <!-- Ceph · series-2 dusty-blue · [7,7,7,4,6] -->
@@ -68,19 +68,19 @@
 
         <!-- Legend -->
         <line x1="40" y1="456" x2="960" y2="456" stroke="#2d3142" stroke-width="0.8" stroke-opacity="0.10"/>
-        <text x="40" y="472" fill="#4f5d75" font-size="8" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
+        <text x="40" y="472" fill="#4f5d75" font-size="10.5" font-family="'Geist Mono', monospace" letter-spacing="0.18em">LEGEND</text>
 
         <rect x="40"  y="484" width="16" height="8" fill="#bf4520" stroke="#bf4520" stroke-width="1.5" fill-opacity="0.18"/>
-        <text x="64"  y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">MinIO · recommended</text>
+        <text x="64"  y="492" fill="#4f5d75" font-size="10.5" font-family="'Geist', sans-serif">MinIO · recommended</text>
 
         <rect x="220" y="484" width="16" height="8" fill="#7c8f6f" stroke="#7c8f6f" stroke-width="1.5" fill-opacity="0.18"/>
-        <text x="244" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Amazon S3</text>
+        <text x="244" y="492" fill="#4f5d75" font-size="10.5" font-family="'Geist', sans-serif">Amazon S3</text>
 
         <rect x="344" y="484" width="16" height="8" fill="#5e7a9b" stroke="#5e7a9b" stroke-width="1.5" fill-opacity="0.18"/>
-        <text x="368" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Ceph</text>
+        <text x="368" y="492" fill="#4f5d75" font-size="10.5" font-family="'Geist', sans-serif">Ceph</text>
 
         <rect x="424" y="484" width="16" height="8" fill="#b8915a" stroke="#b8915a" stroke-width="1.5" fill-opacity="0.18"/>
-        <text x="448" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif">Google Cloud Storage</text>
+        <text x="448" y="492" fill="#4f5d75" font-size="10.5" font-family="'Geist', sans-serif">Google Cloud Storage</text>
 
-        <text x="608" y="492" fill="#4f5d75" font-size="8.5" font-family="'Geist', sans-serif" font-style="italic">One coral. Position is the signal — color reserved for the recommended option.</text>
+        <text x="608" y="492" fill="#4f5d75" font-size="10.5" font-family="'Geist', sans-serif" font-style="italic">One coral. Position is the signal — color reserved for the recommended option.</text>
       </svg>

@@ -5,7 +5,7 @@ Each diagram type is provided in three formats:
 
 - **HTML** (`html/NN-type.html`) — self-contained HTML with inline SVG
 - **SVG** (`svg/NN-type.svg`) — standalone vector SVG with scoped CSS and prefixed IDs
-- **PNG** (`png/NN-type.png`) — 2x high-resolution raster export
+- **PNG** (`png/NN-type.png`) — 4x high-resolution raster export (400% zoom-safe, `>= 10.5px` minimum font size)
 
 ## All 54 Diagram Types
 
